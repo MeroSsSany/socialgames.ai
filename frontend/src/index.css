@@ -1,0 +1,30 @@
+body {
+    margin: 0;
+    height: 100dvh;
+}
+
+#root,
+.app-container {
+    height: 100%;
+    display: flex;
+    /* 3. Let the parents pass the flex behavior down */
+    flex-direction: column;
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    background-color: rgb(0, 0, 16);
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+main * {
+    color: white;
+}

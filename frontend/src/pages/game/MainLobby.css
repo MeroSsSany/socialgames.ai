@@ -1,0 +1,396 @@
+.lobby-section {
+    background-color: rgb(52, 52, 52);
+    border-radius: 20px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: rgb(92, 92, 92);
+    display: grid;
+        grid-template-rows: auto 1fr auto;
+        align-items: start;
+        justify-items: center;
+        padding: 5px;
+        height: 85dvh;
+        overflow-x: hidden;
+        overflow-y: visible;
+        padding: 8px;
+}
+
+.center-ho {
+    align-items: center;
+}
+
+.header-force {
+    grid-row: 1;
+    margin: 0;
+}
+
+.chat {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    align-self: stretch;
+}
+
+.cen {
+    text-align: center;
+}
+
+.no-mrg {
+    margin: 0;
+}
+
+.flex-col {
+    flex-direction: column;
+}
+
+.lynch {
+    display: grid;
+    grid-template-columns: 1fr 4fr 1fr;
+    gap: 10px;
+}
+
+.player-select {
+    grid-row: 2;
+    display: flex;
+    gap: 4px;
+    max-width: 500px;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+}
+
+.plr-option {
+    text-align: center;
+    font-weight: bold;
+    font-size: medium;
+    background-color: rgb(62, 19, 102);
+    border-style: solid;
+    border-color: blueviolet;
+    border-radius: 50px;
+    border-width: 3px;
+    padding: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.plr-display {
+    text-align: center;
+    font-weight: bold;
+    font-size: medium;
+    background-color: rgb(0, 0, 195);
+    border-style: solid;
+    border-color: rgb(0, 18, 84);
+    border-radius: 50px;
+    border-width: 3px;
+    padding: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.gap * {
+    margin-left: 2px;
+    margin-right: 2px;
+}
+
+.plr-option:hover {
+    border-color: rgb(89, 29, 145);
+}
+
+.force-center-d {
+    align-self: center;
+    justify-self: center;
+}
+
+.chat-name {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+}
+
+.plr-select {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    justify-self: stretch;
+    justify-content: start;
+}
+
+.plr-select .plr {
+    justify-self: start;
+}
+
+.fill {
+    width: auto;
+}
+
+.lobby-section * {
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+main * {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.center-d {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main {
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    gap: 20px;
+    padding: 10px;
+}
+
+.game-main {
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    gap: 20px;
+    padding: 10px;
+}
+
+.plr {
+    background-color: rgb(199, 199, 199);
+    border-radius: 10px;
+    border-width: 5px;
+    border-color: rgb(255, 255, 255);
+    border-style: solid;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-bottom: 10px;
+}
+
+.plr * {
+    color: black;
+}
+
+.plr p {
+    font-size: large;
+    font-weight: bold;
+}
+
+.plr button {
+    margin-top: auto;
+    margin-bottom: auto;
+    padding: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+    background-color: rgb(237, 0, 0);
+    font-size: large;
+    border: none;
+    border-radius: 10px;
+    color: white;
+}
+
+.plr button:hover {
+    background-color: rgb(156, 0, 0);
+    color: rgb(195, 195, 195);
+}
+
+.msg {
+    background-color: rgb(106, 106, 106);
+    padding: 10px;
+    margin: 5px;
+    min-width: 250px;
+    max-width: 500px;
+    border-radius: 10px;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+
+.msg h3, .msg p {
+    margin: 0;
+}
+
+.msg h3 {
+    margin-bottom: 5px;
+}
+
+.chat {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    overflow-y: auto;
+    overflow-x: hidden;
+    flex: 1;
+}
+
+.me {
+    align-self: flex-end;
+    background-color: rgb(0, 0, 129);
+}
+
+.prompt {
+    width: 100%;
+}
+
+option {
+    color: black;
+}
+
+.prompt div {
+    display: grid;
+    grid-template-columns: 6fr 1fr;
+    gap: 10px;
+}
+
+.prompt div input, .main-input {
+    color: black;
+    padding: 10px;
+    border-radius: 10px;
+    border-color: grey;
+    font-size: medium;
+}
+
+.mini-input-prompt {
+    color: black;
+    padding: 5px;
+    border-radius: 10px;
+    border-color: grey;
+}
+
+.prompt div button, .main-btn {
+    background-color: blue;
+    border: none;
+    border-radius: 20px;
+    font-size: large;
+}
+
+/* Target the select menu specifically within the lobby section */
+.lobby-section select {
+    color: black !important;
+    background-color: white;
+    /* Explicitly set background so black text is visible */
+    border-radius: 10px;
+    padding: 8px;
+}
+
+/* Target the dropdown menu option items explicitly */
+.lobby-section select option {
+    color: black !important;
+    background-color: white;
+}
+
+.main-info-lynch {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.main-info-lynch div {
+    height: auto;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 5px;
+}
+
+.main-btn {
+    color: white;
+    background-color: blue;
+    border: none;
+    border-radius: 20px;
+    font-size: large;
+}
+
+button {
+    border: none;
+    border-radius: 20px;
+    font-size: large;
+}
+
+.plr-settings button {
+    padding: 10px;
+    margin-top: 10px;
+    margin-left: 5px;
+    margin-right: 5px;
+    padding-left: 15px;
+    padding-right: 15px;
+    font-size: large;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.main-btn:disabled {
+    background-color: rgb(0, 0, 74);
+    color: rgb(171, 171, 171);
+}
+
+.main-btn:hover {
+    background-color: rgb(0, 0, 188);
+}
+
+input:disabled::placeholder {
+    color:rgb(113, 212, 255)
+}
+
+.secondary {
+    background-color: darkgray;
+    color: black;
+}
+
+.secondary:hover {
+    background-color: rgb(117, 117, 117);
+}
+
+.chat-history {
+    display: grid;
+    grid-template-columns: 1fr, 3fr;
+}
+
+.modal {
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dia {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    z-index: 1000;
+    padding: 20px;
+    background-color: rgb(2, 2, 55);
+    border-radius: 10px;
+    border-color: blue;
+    border-width: 1px;
+    border-style: solid;
+    gap: 10px;
+}
+
+.dia h2 {
+    margin-top: 0;
+}
+
+.spacing {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.checkbox label {
+    margin-left: 10px;
+}
+
+.checkbox input {
+    width: 15px;
+    height: 15px;
+}

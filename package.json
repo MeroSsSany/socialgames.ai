@@ -1,0 +1,23 @@
+{
+  "type": "module",
+  "dependencies": {
+    "@ai-sdk/groq": "^4.0.21",
+    "@google/genai": "^2.8.0",
+    "@openrouter/sdk": "^1.2.68",
+    "ai": "^7.0.51",
+    "bad-words": "^4.0.0",
+    "cerebras": "^0.0.1-security.1",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "groq-sdk": "^1.5.0",
+    "nodal-cli": "^1.2.0",
+    "openai": "^7.5.0",
+    "socket.io": "^4.8.3",
+    "socket.io-client": "^4.8.3",
+    "subtlex-word-frequencies": "^2.0.0",
+    "uuid": "^14.0.0",
+    "zod": "^4.4.3"
+  }
+}
